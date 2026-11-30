@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Temmy Scent | Luxury Perfumes</title>
+  <meta name="description" content="Temmy Scent: premium perfumes for every moment.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Intro animation -->
+  <div id="intro" class="intro">
+    <div>
+      <div class="monogram">T</div>
+      <span class="intro-welcome">Welcome to</span>
+      <h1 class="intro-logo">Temmy <span>Scent</span></h1>
+      <div class="intro-line"></div>
+      <p>Luxury Fragrances</p>
+    </div>
+  </div>
+
+  <!-- Login / Sign up -->
+  <div id="auth" class="auth">
+    <div class="auth-box">
+      <div class="auth-art">
+        <span class="gold">Welcome to</span>
+        <div class="logo">Temmy <span>Scent</span></div>
+        <p>Sign in to save your cart, get early access to new fragrances and enjoy a more personal experience.</p>
+      </div>
+      <div class="auth-form">
+        <div class="auth-mobile-head">
+          <span>Welcome to</span>
+          <b class="logo">Temmy <span>Scent</span></b>
+        </div>
+        <div class="tabs">
+          <button type="button" id="tabLogin" class="on">Login</button>
+          <button type="button" id="tabSignup">Sign up</button>
+        </div>
+        <form id="authForm" novalidate>
+          <h3 id="authTitle">Welcome back</h3>
+          <p class="sub" id="authSub">Login to continue shopping.</p>
+          <input type="text" id="aName" placeholder="Full name" autocomplete="name" hidden>
+          <input type="email" id="aEmail" placeholder="Email address" autocomplete="email">
+          <div class="pw">
+            <input type="password" id="aPass" placeholder="Password (min 6 characters)" autocomplete="current-password">
+            <button type="button" id="togglePw">Show</button>
+          </div>
+          <button type="button" class="linkbtn" id="forgotLink">Forgot password?</button>
+          <div class="auth-err" id="authErr" role="alert"></div>
+          <button class="btn" type="submit" id="authSubmit">Login</button>
+          <button type="button" class="linkbtn center" id="backLogin" hidden>&larr; Back to login</button>
+        </form>
+        <button type="button" class="guest" id="guestBtn">Continue as guest</button>
+      </div>
+    </div>
+  </div>
+
+  <header class="nav">
+    <a href="#home" class="logo">Temmy <span>Scent</span></a>
+    <nav id="menu">
+      <a href="#home">Home</a>
+      <a href="#latest">New 2026</a>
+      <a href="#shop">Shop</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="nav-actions">
+      <button id="authBtn" class="auth-btn">Login</button>
+      <button id="cartBtn" class="cart-btn" aria-label="Open cart">🛍 <span id="cartCount">0</span></button>
+      <button id="burger" class="burger" aria-label="Menu">☰</button>
+    </div>
+  </header>
+
+  <section id="home" class="hero">
+    <div class="hero-text">
+      <p class="eyebrow">Luxury fragrances</p>
+      <h1>Wear a scent<br>they will remember.</h1>
+      <p>Long-lasting perfumes crafted to match your mood, your style and your story.</p>
+      <a href="#shop" class="btn">Shop Collection</a>
+    </div>
+  </section>
+
+  <section class="features">
+    <div><b>Long lasting</b><span>8+ hours of wear</span></div>
+    <div><b>Authentic</b><span>Quality ingredients</span></div>
+    <div><b>Fast delivery</b><span>Nationwide</span></div>
+  </section>
+
+  <section id="latest" class="section latest">
+    <p class="eyebrow center">Just landed</p>
+    <h2>New Arrivals 2026</h2>
+    <div class="carousel">
+      <button class="car-btn prev" id="prevBtn" aria-label="Previous perfumes">&#8249;</button>
+      <div class="track" id="track"></div>
+      <button class="car-btn next" id="nextBtn" aria-label="Next perfumes">&#8250;</button>
+    </div>
+    <div class="dots" id="dots"></div>
+  </section>
+
+  <section id="shop" class="section">
+    <h2>Our Collection</h2>
+    <div class="search">
+      <span class="search-ico" aria-hidden="true">🔍</span>
+      <input type="search" id="search" placeholder="Search perfumes by name or notes..." aria-label="Search perfumes" autocomplete="off">
+    </div>
+    <div class="filters" id="filters">
+      <button class="chip active" data-f="all">All</button>
+      <button class="chip" data-f="women">Women</button>
+      <button class="chip" data-f="men">Men</button>
+      <button class="chip" data-f="unisex">Unisex</button>
+    </div>
+    <div class="grid" id="products"></div>
+  </section>
+
+  <section id="about" class="section about">
+    <h2>About Temmy Scent</h2>
+    <p>Temmy Scent was born from a love of fragrance and the belief that everyone deserves to smell amazing. Every bottle is chosen with care, so you can walk into any room with confidence.</p>
+  </section>
+
+  <section id="contact" class="section">
+    <h2>Get in Touch</h2>
+    <form id="contactForm" class="form">
+      <input type="text" id="cName" placeholder="Your name" required>
+      <input type="tel" id="cPhone" placeholder="Phone number" required>
+      <textarea id="cMsg" rows="4" placeholder="Your message" required></textarea>
+      <button class="btn" type="submit">Send via WhatsApp</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>© <span id="year"></span> Temmy Scent. All rights reserved.</p>
+  </footer>
+
+  <div class="overlay" id="overlay"></div>
+  <aside class="drawer" id="drawer" aria-label="Shopping cart">
+    <div class="drawer-head"><h3>Your Cart</h3><button id="closeCart" aria-label="Close">✕</button></div>
+    <div id="cartItems" class="cart-items"></div>
+    <div class="drawer-foot">
+      <div class="total"><span>Total</span><b id="cartTotal">₦0</b></div>
+      <button class="btn full" id="checkout">Order on WhatsApp</button>
+    </div>
+  </aside>
+
+  <script src="products.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
